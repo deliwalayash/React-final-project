@@ -1,0 +1,309 @@
+:root{
+    --primarycolor: #212529
+}
+
+body{
+    background-color:#212529 !important;
+}
+
+/* General Layout and Background */
+.blog-page-container {
+  background-color:(var(--primarycolor)); /* Dark background matching the movie page */
+  color: #fff;
+  min-height: 100vh;
+  font-family: Arial, sans-serif; /* Use your actual font stack */
+}
+
+/* Header/Navigation (matching your screenshot's dark theme) */
+.navbar-placeholder {
+  /* Copy the exact styling for your existing navigation/header */
+  background-color: #000;
+  padding: 15px 50px;
+}
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    color: #e50914; /* Netflix Red */
+    font-size: 24px;
+    font-weight: bold;
+}
+.nav-links a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    opacity: 0.8;
+}
+.nav-links a.active {
+    opacity: 1;
+    font-weight: bold;
+}
+.sign-in-btn {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    margin-left: 20px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+
+/* Main Content */
+.blog-content {
+  padding: 40px 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-title {
+  color: #e50914; /* Netflix Red for emphasis */
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 2.5em;
+}
+
+.section-title {
+  margin-top: 40px;
+  margin-bottom: 25px;
+  font-size: 1.8em;
+  color: #fff;
+  border-left: 5px solid #e50914;
+  padding-left: 10px;
+}
+
+/* Featured Post Styling (larger and more prominent) */
+.featured-section .blog-post-card {
+  display: flex;
+  background-color: #222;
+  border: 1px solid #333;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.featured-section .post-image {
+  width: 40%;
+  height: auto;
+  object-fit: cover;
+}
+
+.featured-section .post-content {
+  padding: 30px;
+  width: 60%;
+}
+
+.featured-section .post-title {
+  font-size: 2.2em;
+  color: #e50914;
+}
+
+/* Recent Posts Grid */
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* Individual Post Card Styling */
+.blog-post-card {
+  background-color: #1c1c1c; /* Slightly lighter than background */
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.blog-post-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
+}
+
+.post-image {
+  width: 100%;
+  height: 200px; /* Fixed height for consistency */
+  object-fit: cover;
+}
+
+.post-content {
+  padding: 20px;
+}
+
+.post-title {
+  font-size: 1.4em;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.post-excerpt {
+  color: #aaa;
+  font-size: 0.9em;
+  margin-bottom: 15px;
+}
+
+.post-meta {
+  font-size: 0.8em;
+  color: #888;
+  margin-bottom: 15px;
+}
+
+.post-tags .tag {
+  display: inline-block;
+  background-color: #e50914;
+  color: #fff;
+  font-size: 0.75em;
+  padding: 3px 8px;
+  border-radius: 3px;
+  margin-right: 5px;
+  margin-top: 5px;
+}
+
+.read-more-btn {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 15px;
+  cursor: pointer;
+  border-radius: 3px;
+  width: 100%;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.read-more-btn:hover {
+  background-color: #ff3340;
+}
+
+/* Footer */
+.footer-placeholder {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+    border-top: 1px solid #333;
+    color: #888;
+    font-size: 0.9em;
+}
+
+/* Container and Background - Same as Blog Page */
+.contact-page-container {
+  background-color: var(--primarycolor); 
+  color: #fff;
+  min-height: 100vh;
+  font-family: Arial, sans-serif; 
+}
+
+/* Header/Navigation - Same as Blog Page */
+.navbar-placeholder {
+    /* Copy the exact styling for your existing navigation/header */
+    background-color: #000;
+    padding: 15px 50px;
+}
+/* ... (Include all the navbar styles from the previous response) ... */
+
+
+/* Main Content */
+.contact-content {
+  padding: 40px 50px;
+  max-width: 800px; /* Narrower for a contact form */
+  margin: 0 auto;
+}
+
+.contact-page-title {
+  color: #e50914; 
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2.5em;
+}
+
+/* Contact Information Section */
+.contact-info {
+  background-color: #1c1c1c;
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+  border-left: 5px solid #e50914;
+}
+
+.contact-info h2 {
+  color: #fff;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.info-details p {
+    margin-top: 10px;
+    font-size: 1.1em;
+    color: #ccc;
+}
+
+/* Contact Form Section */
+.contact-form-section h2 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #ccc;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px;
+  background-color: #222; /* Dark input background */
+  border: 1px solid #444;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 1em;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #e50914;
+  outline: none;
+}
+
+.submit-btn {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 1.1em;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #ff3340;
+}
+
+/* Footer - Same as Blog Page */
+.footer-placeholder {
+    /* Copy the exact styling for your footer */
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+    border-top: 1px solid #333;
+    color: #888;
+    font-size: 0.9em;
+}
